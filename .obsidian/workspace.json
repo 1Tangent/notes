@@ -20,6 +20,18 @@
               "icon": "lucide-file",
               "title": "矩阵分析"
             }
+          },
+          {
+            "id": "e933419eb96be501",
+            "type": "leaf",
+            "state": {
+              "type": "codex-echoink-home",
+              "state": {
+                "module": "overview"
+              },
+              "icon": "layout-grid",
+              "title": "工作台"
+            }
           }
         ]
       }
