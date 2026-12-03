@@ -1,4 +1,27 @@
 .trash/
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.gitignore
+.echoink/
+
+# Obsidian workspace layout and OS metadata
+/.obsidian/**/.DS_Store
+/.obsidian/workspace.json
+/.obsidian/workspace-mobile.json
+/.obsidian/workspaces.json
+
+# Obsidian Git settings and generated authentication helper
+/.obsidian/plugins/obsidian-git/data.json
+/.obsidian/plugins/obsidian-git/obsidian_askpass.sh
+
+# EchoInk sign-in, device state, private agent data, and caches
+/.obsidian/plugins/codex-echoink/data.json
+/.obsidian/plugins/codex-echoink/home-activity.json
+/.obsidian/plugins/codex-echoink/usage-statistics.json
+/.obsidian/plugins/codex-echoink/skill-cache/
+/.obsidian/plugins/codex-echoink/vault-identity-backups/
+/.obsidian/plugins/codex-echoink/pi-agent-product-v1/.echoink/shared-user/
+/.obsidian/plugins/codex-echoink/pi-agent-product-v1/bindings/
+/.obsidian/plugins/codex-echoink/pi-agent-product-v1/vaults/
+/.obsidian/plugins/codex-echoink/pi-agent-product-v1/company.v1.json
+/.obsidian/plugins/codex-echoink/pi-agent-product-v1/identity-migration-report.json
+/.obsidian/plugins/codex-echoink/pi-agent-product-v1/inline-requests.v1.json
+/.obsidian/plugins/codex-echoink/pi-agent-product-v1/mobile-memory-migration.json
+/.obsidian/plugins/codex-echoink/pi-agent-product-v1/vault-identity.json
