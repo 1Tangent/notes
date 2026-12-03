@@ -1,11 +1,8 @@
 .trash/
 .echoink/
 
-# Obsidian workspace layout and OS metadata
+# Obsidian OS metadata
 /.obsidian/**/.DS_Store
-/.obsidian/workspace.json
-/.obsidian/workspace-mobile.json
-/.obsidian/workspaces.json
 
 # Obsidian Git settings and generated authentication helper
 /.obsidian/plugins/obsidian-git/data.json
