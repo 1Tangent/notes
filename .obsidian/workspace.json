@@ -32,7 +32,14 @@
               "icon": "layout-grid",
               "title": "工作台"
             }
-          },
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "dd5ad2446488094d",
+        "type": "tabs",
+        "children": [
           {
             "id": "9a4a113243e74a95",
             "type": "leaf",
@@ -47,8 +54,7 @@
               "title": "凸优化"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -228,7 +234,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 310.78515625
+    "width": 310.78515625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
